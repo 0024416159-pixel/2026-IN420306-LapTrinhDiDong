@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/bai1.iml" filepath="$PROJECT_DIR$/bai1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/baithuchanh1/bai1.iml" filepath="$PROJECT_DIR$/baithuchanh1/bai1.iml" />
       <module fileurl="file://$PROJECT_DIR$/android/bai1_android.iml" filepath="$PROJECT_DIR$/android/bai1_android.iml" />
     </modules>
   </component>
