@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 void main() {
@@ -98,174 +97,121 @@ class ProfileScreen extends StatelessWidget {
                 // Họ tên
                 const Text(
                   'NGUYỄN NGỌC NHƯ Ý',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 22,
-                    fontWeight: FontWeight.bold,
-                    color: Color(0xFFAD456E),
-                  ),
-                ),
+textAlign: TextAlign.center,
+style: TextStyle(
+fontSize: 22,
+fontWeight: FontWeight.bold,
+color: Color(0xFFAD456E),
+),
+),
 
-                const SizedBox(height: 8),
+const SizedBox(height: 8),
 
-                Text(
-                  'Sinh viên Công nghệ thông tin',
-                  style: TextStyle(
-                    fontSize: 15,
-                    color: Colors.grey.shade600,
-                  ),
-                ),
+Text(
+'Sinh viên Công nghệ thông tin',
+style: TextStyle(
+fontSize: 15,
+color: Colors.grey.shade600,
+),
+),
 
-                const SizedBox(height: 22),
+const SizedBox(height: 22),
 
-                // Đường phân cách
-                Divider(color: Colors.pink.shade100),
+// Đường phân cách
+Divider(color: Colors.pink.shade100),
 
-                const SizedBox(height: 15),
+const SizedBox(height: 15),
 
-                // Thông tin cá nhân
-                buildInfo(
-                  Icons.badge,
-                  'Mã sinh viên',
-                  '0024419159',
-                ),
+// Thông tin cá nhân
+buildInfo(
+Icons.badge,
+'Mã sinh viên',
+'0024419159',
+),
 
-                buildInfo(
-                  Icons.school,
-                  'Trường',
-                  'Đại học Đồng Tháp',
-                ),
+buildInfo(
+Icons.school,
+'Trường',
+'Đại học Đồng Tháp',
+),
 
-                buildInfo(
-                  Icons.computer,
-                  'Ngành học',
-                  'Công nghệ thông tin',
-                ),
+buildInfo(
+Icons.computer,
+'Ngành học',
+'Công nghệ thông tin',
+),
 
-                buildInfo(
-                  Icons.email,
-                  'Email',
-                  'ngocy.063680@gmail.com',
-                ),
+const SizedBox(height: 20),
 
-                buildInfo(
-                  Icons.phone,
-                  'Số điện thoại',
-                  '0368025580',
-                ),
+Text(
+'Flutter Profile App',
+style: TextStyle(
+fontSize: 12,
+color: Colors.grey.shade500,
+fontStyle: FontStyle.italic,
+),
+),
+],
+),
+),
+),
+),
+);
+}
 
-                const SizedBox(height: 20),
+// Widget hiển thị từng dòng thông tin
+Widget buildInfo(
+IconData icon,
+String title,
+String value,
+) {
+return Padding(
+padding: const EdgeInsets.symmetric(vertical: 10),
+child: Row(
+crossAxisAlignment: CrossAxisAlignment.start,
+children: [
+Container(
+padding: const EdgeInsets.all(9),
+decoration: BoxDecoration(
+color: Colors.pink.shade50,
+borderRadius: BorderRadius.circular(10),
+),
+child: Icon(
+icon,
+color: Colors.pink.shade400,
+size: 22,
+),
+),
 
-                // Giới thiệu
-                Container(
-                  width: double.infinity,
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    color: Colors.pink.shade50,
-                    borderRadius: BorderRadius.circular(15),
-                  ),
-                  child: const Column(
-                    children: [
-                      Icon(
-                        Icons.favorite,
-                        color: Colors.pink,
-                        size: 25,
-                      ),
-                      SizedBox(height: 8),
-                      Text(
-                        'GIỚI THIỆU',
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
-                          color: Color(0xFFAD456E),
-                          fontSize: 16,
-                        ),
-                      ),
-                      SizedBox(height: 8),
-                      Text(
-                        'Xin chào! Mình là Nguyễn Ngọc Như Ý, '
-                            'sinh viên ngành Công nghệ thông tin. ',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontSize: 14,
-                          height: 1.5,
-                          color: Colors.black87,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
+const SizedBox(width: 12),
 
-                const SizedBox(height: 15),
+Expanded(
+child: Column(
+crossAxisAlignment: CrossAxisAlignment.start,
+children: [
+Text(
+title,
+style: TextStyle(
+fontSize: 13,
+color: Colors.grey.shade600,
+),
+),
 
-                Text(
-                  'Flutter Profile App',
-                  style: TextStyle(
-                    fontSize: 12,
-                    color: Colors.grey.shade500,
-                    fontStyle: FontStyle.italic,
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
+const SizedBox(height: 4),
 
-  // Widget hiển thị từng dòng thông tin
-  Widget buildInfo(
-      IconData icon,
-      String title,
-      String value,
-      ) {
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 10),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Container(
-            padding: const EdgeInsets.all(9),
-            decoration: BoxDecoration(
-              color: Colors.pink.shade50,
-              borderRadius: BorderRadius.circular(10),
-            ),
-            child: Icon(
-              icon,
-              color: Colors.pink.shade400,
-              size: 22,
-            ),
-          ),
-
-          const SizedBox(width: 12),
-
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  title,
-                  style: TextStyle(
-                    fontSize: 13,
-                    color: Colors.grey.shade600,
-                  ),
-                ),
-
-                const SizedBox(height: 4),
-
-                Text(
-                  value,
-                  style: const TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w600,
-                    color: Colors.black87,
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
+Text(
+value,
+style: const TextStyle(
+fontSize: 14,
+fontWeight: FontWeight.w600,
+color: Colors.black87,
+),
+),
+],
+),
+),
+],
+),
+);
+}
 }
